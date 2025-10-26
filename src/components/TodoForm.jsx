@@ -5,6 +5,7 @@ function TodoForm({ addTodo }) {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    if (!content) return;
     addTodo(content);
     setContent("");
   };
